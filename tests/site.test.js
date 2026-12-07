@@ -14,7 +14,7 @@ const document = dom.window.document;
 describe('Coffee Shop Website Tests', () => {
 
 it('should have the correct page title', () => {
-expect(document.title).toBe('Coffee Website');
+expect(document.title).toBe('Coffee Shop - CI/CD Project');
 });
 
 it('should contain all main sections', () => {
