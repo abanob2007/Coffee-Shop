@@ -1,6 +1,6 @@
 name: Coffee Shop CI/CD
 
-'on':
+on:
 push:
 branches:
 - main
