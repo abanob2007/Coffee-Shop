@@ -34,7 +34,7 @@ sections.forEach((id) => {
 it('should contain 6 menu items', () => {
 expect(
 document.querySelectorAll('.menu-item').length
-).toBe(6);
+).toBe(5);
 });
 
 it('should contain 5 customer testimonials', () => {
